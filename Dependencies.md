@@ -18,7 +18,7 @@
 * asgiref
      * ASGI is a standard for Python asynchronous web apps and servers to communicate with each other, and positioned as an asynchronous successor to WSGI.
 * django-cors-headers
-     * 
+     * django-cors-headers is a Django application for handling the server headers required for Cross-Origin Resource Sharing (CORS).
 * djangorestframework
      * Django REST framework is a powerful and flexible toolkit for building Web APIs.
 * psycopg2-binary

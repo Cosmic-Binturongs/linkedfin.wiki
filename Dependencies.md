@@ -34,5 +34,6 @@
 * toml
      * This file contains build system requirements and information, which are used by pip to build the package.
 * Django
-     *
-* Pillow 
+     * A high-level Python web framework that encourages rapid development and clean, pragmatic design.
+* Pillow
+     * Pillow is the friendly PIL fork by Alex Clark and Contributors. PIL is the Python Imaging Library by Fredrik Lundh and Contributors. 

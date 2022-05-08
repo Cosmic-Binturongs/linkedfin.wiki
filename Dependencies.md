@@ -1,9 +1,9 @@
 # Front-end
 
 * framer-motion
-     * Framer Motion is an open source, production-ready library that's designed for all creative developers
+     * Framer Motion is an open source, production-ready library that's designed for all creative developers.
 * js-cookie
-     * A simple, lightweight JavaScript API for handling cookies
+     * A simple, lightweight JavaScript API for handling cookies.
 * react-dom
      * This package serves as the entry point to the DOM and server renderers for React. It is intended to be paired with the generic React package, which is shipped as react to npm.
 * react-router-dom

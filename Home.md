@@ -14,6 +14,6 @@ Members:
 * Kevin Wu
 * Michael DeLucia
 * Michel Lizardo
-* Rodrigo Wanderly
+* Rodrigo Wanderley
 * Stacey Csikos
 
